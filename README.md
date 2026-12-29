@@ -21,4 +21,4 @@ The app will be available at `http://localhost:8501`.
 ## Medical notice
 
 This application is for educational purposes only and does not replace professional medical advice, diagnosis, or treatment.
-Built by Arun Jangra
+Built by Ombir Jangra
